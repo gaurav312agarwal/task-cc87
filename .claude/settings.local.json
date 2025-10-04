@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash([ -s \"$HOME/.nvm/nvm.sh\" ])",
+      "Bash(source:*)",
+      "Bash(nvm install:*)",
+      "Bash(nvm use:*)",
+      "Bash(npm install:*)",
+      "Bash(yarn install)",
+      "Bash(cp:*)",
+      "Bash(systemctl status:*)",
+      "Read(//usr/lib/**)",
+      "Bash(curl -fsSL https://www.mongodb.org/static/pgp/server-7.0.asc)",
+      "Bash(sudo gpg:*)",
+      "Bash(docker:*)",
+      "Bash(systemctl:*)",
+      "Bash(podman run:*)",
+      "Bash(podman ps:*)",
+      "Bash(yarn start)",
+      "Bash(yarn build)",
+      "Bash(curl:*)",
+      "Bash(netstat:*)",
+      "Bash(ss:*)",
+      "Bash(find:*)",
+      "Bash(convert:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
